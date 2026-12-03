@@ -1,6 +1,10 @@
 {
 
-  "epo": "/network/lustre/iss02/cenir/analyse/meeg/BRAINLIFE/datasets/dummy-epo.fif",
-  "ica": "/network/lustre/iss02/cenir/analyse/meeg/BRAINLIFE/code/app-ICA-fit-epo/out_dir/ica.fif",
-  "exclude": "0; 1, 13 14"
+  "epo": "/path/to/sub-01_task-example_epo.fif",
+  "ica": "/path/to/sub-01_task-example_ica.fif",
+  "exclude": "",
+  "reject_EOG": true,
+  "reject_ECG": true,
+  "EOG_chan": "E37",
+  "ECG_chan": "E133"
 }
